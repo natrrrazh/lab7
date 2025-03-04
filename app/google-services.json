@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "172201304490",
+    "firebase_url": "https://product-list-788eb-default-rtdb.firebaseio.com",
+    "project_id": "product-list-788eb",
+    "storage_bucket": "product-list-788eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172201304490:android:51d6e797ae17edb6e08bd3",
+        "android_client_info": {
+          "package_name": "com.example.firebasedemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7YjMfPGmkHHQIm17dRrxtVl4nqQHZpVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172201304490:android:2e740ac91a3cf45ce08bd3",
+        "android_client_info": {
+          "package_name": "com.example.firebaseproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7YjMfPGmkHHQIm17dRrxtVl4nqQHZpVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172201304490:android:ba618608abe25e43e08bd3",
+        "android_client_info": {
+          "package_name": "com.example.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7YjMfPGmkHHQIm17dRrxtVl4nqQHZpVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172201304490:android:d30b95b70747f562e08bd3",
+        "android_client_info": {
+          "package_name": "com.example.productlist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7YjMfPGmkHHQIm17dRrxtVl4nqQHZpVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
